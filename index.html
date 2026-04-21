@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudAnalogy - Zoho Solutions</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+    body {background:#f5f7fb;color:#333;}
+
+    header {
+      background:#0d1b2a;
+      color:#fff;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header h1 {color:#00b4d8;}
+    nav a {
+      color:#fff;
+      margin:0 15px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    nav a:hover {color:#00b4d8;}
+
+    .hero {
+      height:90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      background:linear-gradient(to right,#0077b6,#00b4d8);
+      color:white;
+    }
+
+    .hero h2 {font-size:48px;margin-bottom:20px;}
+    .hero button {
+      padding:12px 25px;
+      border:none;
+      background:#0d1b2a;
+      color:white;
+      cursor:pointer;
+      border-radius:5px;
+    }
+
+    .services {
+      padding:60px 40px;
+      text-align:center;
+    }
+
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .card {
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover {transform:translateY(-10px);}    
+
+    footer {
+      background:#0d1b2a;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    .scrollTop {
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#00b4d8;
+      color:white;
+      border:none;
+      padding:10px;
+      border-radius:50%;
+      cursor:pointer;
+      display:none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CloudAnalogy</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Zoho Powered Cloud Solutions</h2>
+  <p>Transform your business with smart automation</p>
+  <button onclick="scrollToServices()">Explore</button>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Zoho CRM</h3>
+      <p>Manage customer relationships efficiently.</p>
+    </div>
+    <div class="card">
+      <h3>Zoho Creator</h3>
+      <p>Build custom apps with ease.</p>
+    </div>
+    <div class="card">
+      <h3>Zoho Books</h3>
+      <p>Simplify your accounting processes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="services">
+  <h2>Contact Us</h2>
+  <p>Email: info@cloudanalogy.com</p>
+</section>
+
+<footer>
+  <p>© 2026 CloudAnalogy | Zoho Consulting Partner</p>
+</footer>
+
+<button class="scrollTop" onclick="scrollToTop()">↑</button>
+
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq3202ee6ada4771c2420bbc3987b9403575c720fe5749719be18e4ce8749b86b4" defer></script>
+
+
+<script>
+  function scrollToServices() {
+    document.getElementById('services').scrollIntoView({behavior:'smooth'});
+  }
+
+  const btn = document.querySelector('.scrollTop');
+  window.onscroll = () => {
+    if (document.documentElement.scrollTop > 200) {
+      btn.style.display = 'block';
+    } else {
+      btn.style.display = 'none';
+    }
+  };
+
+  function scrollToTop() {
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+</script>
+
+</body>
+</html>
+
+
+
+    
+
